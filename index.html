@@ -621,7 +621,7 @@ const GENERAL_FIELDS = [
   { key: "department", label: "สังกัด", type: "select-grouped", groups: DEPARTMENT_GROUPS }
 ];
 
-const ADMIN_PASSWORD = "DOJ-Behavior-2569";
+const ADMIN_PASSWORD = "HRDLED028814833";
 // วาง URL ของ Google Apps Script Web App ที่ deploy แล้วตรงนี้ (ลงท้ายด้วย /exec)
 const SHEETS_API_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
 const MAX_SCORE_PER_Q = 100;
@@ -717,7 +717,7 @@ const App = {
       submittedAt: new Date().toISOString()
     };
     try {
-      await fetch(SHEETS_API_URL, {
+      await fetch(SHEETS_API_URL, {https://script.google.com/macros/s/AKfycbyheDVL12cm_jqabAtEzav2K8ElhKfXB0pyBQqe-yh5nrv04kLx0sIWfWatlCktXY6u/exec}
         method: "POST",
         headers: { "Content-Type": "text/plain;charset=utf-8" }, // ใช้ text/plain เพื่อเลี่ยง CORS preflight ที่ Apps Script ไม่รองรับ
         body: JSON.stringify(record)
